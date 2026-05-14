@@ -1,0 +1,59 @@
+[
+  {
+    "model": "DecisionTree",
+    "best_params": {
+      "max_depth": 2,
+      "max_features": 0.5129695700716763,
+      "min_samples_leaf": 22,
+      "min_samples_split": 26
+    },
+    "best_cv_mae": 0.021066526134870086
+  },
+  {
+    "model": "RandomForest",
+    "best_params": {
+      "max_depth": 13,
+      "max_features": 0.33266596424953077,
+      "min_samples_leaf": 16,
+      "n_estimators": 320
+    },
+    "best_cv_mae": 0.021201580108041185
+  },
+  {
+    "model": "AdaBoost",
+    "best_params": {
+      "estimator__max_depth": 1,
+      "estimator__min_samples_leaf": 12,
+      "learning_rate": 0.31582658024414045,
+      "n_estimators": 285
+    },
+    "best_cv_mae": 0.020908792014374313
+  },
+  {
+    "model": "XGBoost",
+    "best_params": {
+      "colsample_bytree": 0.869944621340081,
+      "learning_rate": 0.024808930346818074,
+      "max_depth": 8,
+      "n_estimators": 140,
+      "reg_alpha": 1.8299193510875615,
+      "reg_lambda": 3.050115733369398,
+      "subsample": 0.7573077359483711
+    },
+    "best_cv_mae": 0.020796898295299068
+  },
+  {
+    "model": "LightGBM",
+    "best_params": {
+      "colsample_bytree": 0.8975135022264298,
+      "learning_rate": 0.09989013482764068,
+      "min_child_samples": 37,
+      "n_estimators": 147,
+      "num_leaves": 38,
+      "reg_alpha": 1.3376825053272146,
+      "reg_lambda": 2.49776706985249,
+      "subsample": 0.8069542256977045
+    },
+    "best_cv_mae": 0.020791929994148223
+  }
+]
